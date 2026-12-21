@@ -1,4 +1,5 @@
 {
+  "outputDirectory": "fe",
   "functions": {
     "api/*.js": {
       "maxDuration": 15
