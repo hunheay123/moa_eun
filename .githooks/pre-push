@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+
+echo "MOA pre-push: running the CI build check"
+npm run build

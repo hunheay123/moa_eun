@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "node server.mjs",
     "start": "node server.mjs",
-    "build": "node --check api/classify.js && node --check server.mjs && node --check app.js"
+    "build": "node --check api/classify.js && node --check server.mjs && node --check app.js && node --check fe/prototype.js"
   },
   "engines": {
     "node": ">=20"
