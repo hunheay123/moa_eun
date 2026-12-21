@@ -1,4 +1,5 @@
 {
+  "framework": null,
   "outputDirectory": "fe",
   "functions": {
     "api/*.js": {
